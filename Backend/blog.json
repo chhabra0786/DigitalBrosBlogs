@@ -1,0 +1,20 @@
+[
+    {
+      "title": "Understanding MongoDB",
+      "content": "MongoDB is a NoSQL database.",
+      "author": "Ritish",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c"
+    },
+    {
+      "title": "Getting Started with Express",
+      "content": "Express is backend framework.",
+      "author": "Admin",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4"
+    },
+    {
+      "title": "Why Learn React?",
+      "content": "React is powerful frontend library.",
+      "author": "Ritish",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee"
+    }
+  ]
