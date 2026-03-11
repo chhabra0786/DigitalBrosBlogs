@@ -15,12 +15,15 @@ mongoose.connect(process.env.MONGO_URI)
 const blogRoutes = require("./routes/blogRoutes");
 app.use("/api/blogs", blogRoutes);
 
-app.get("/", (req, res) => {
-  res.send("Server running");
-});
 const subscriberRoutes = require("./routes/subscriberRoutes");
 app.use("/api/subscribers", subscriberRoutes);
 
-app.listen(5000, () => {
-  console.log("Server running on port 5000");
+app.get("/", (req, res) => {
+  res.send("DigitalBrosBlogs API is running 🚀");
+});
+
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 });
