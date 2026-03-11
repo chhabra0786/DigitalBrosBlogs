@@ -15,6 +15,9 @@ mongoose.connect(process.env.MONGO_URI)
 const blogRoutes = require("./routes/blogRoutes");
 app.use("/api/blogs", blogRoutes);
 
+app.get("/", (req, res) => {
+  res.send("Server running");
+});
 const subscriberRoutes = require("./routes/subscriberRoutes");
 app.use("/api/subscribers", subscriberRoutes);
 
