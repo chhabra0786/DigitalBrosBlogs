@@ -13,7 +13,7 @@ function PrivateRoute({ children }) {
 
     /* Optional: expire session after 2 hours even in same tab */
     const TWO_HOURS = 2 * 60 * 60 * 1000;
-    const isExpired = ts && Date.now() - parseInt(ts, 10) > TWO_HOURS;
+    const isExpired = ts && Date.now - parseInt(ts, 10) > TWO_HOURS;
 
     if (!auth || isExpired) {
         if (isExpired) sessionStorage.clear();

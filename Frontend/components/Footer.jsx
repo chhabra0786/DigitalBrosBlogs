@@ -89,7 +89,7 @@ function Footer() {
                 e.currentTarget.style.transform = "none";
               }}
             >
-              <Icon />
+              {Icon && <Icon />}
             </a>
           ))}
         </div>

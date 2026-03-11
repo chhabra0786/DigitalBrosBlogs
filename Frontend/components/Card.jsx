@@ -14,7 +14,7 @@ function Cards() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/blogs")
+    fetch("https://digitalbrosblogs-1.onrender.com/api/blogs")
       .then((res) => res.json())
       .then((data) => {
         setBlogs(data);
